@@ -1,7 +1,7 @@
 {
   "customKeymaps": {
     "custom.lspzc": {
-      "name": "lspzc按键",
+      "name": "lspzc keymap",
       "overrides": {
         "code.extendSelection": [
           "Ctrl+Up"
