@@ -1,0 +1,31 @@
+{
+  "customKeymaps": {
+    "custom.lspzc": {
+      "name": "lspzc按键",
+      "overrides": {
+        "code.extendSelection": [
+          "Ctrl+Up"
+        ],
+        "editor.moveToPageBottom": [
+          "Ctrl+Alt+Down"
+        ],
+        "editor.moveToPageTop": [
+          "Ctrl+PageUp",
+          "Ctrl+Alt+Up"
+        ],
+        "editor.nextSplitter": [],
+        "editor.prevSplitter": [],
+        "editor.scrollUp": [],
+        "file.settings": [],
+        "navigate.back": [
+          "Ctrl+Alt+Left"
+        ],
+        "navigate.findAction": [],
+        "toolwindow.project": [],
+        "vcs.operations": []
+      },
+      "parent": "intellij-windows"
+    }
+  },
+  "keymap": "custom.lspzc"
+}

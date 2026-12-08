@@ -1,0 +1,35 @@
+{
+  "console": {
+    "softWrap": true
+  },
+  "general": {
+    "confirmExit": false,
+    "reopenLastProject": false
+  },
+  "notifications": {
+    "groups": {
+      "lsp": {
+        "display": "none",
+        "log": true
+      },
+      "run": {
+        "display": "none",
+        "log": true
+      },
+      "system": {
+        "display": "none",
+        "log": true
+      },
+      "tools": {
+        "display": "none",
+        "log": true
+      }
+    }
+  },
+  "terminal": {
+    "fallbackFontFamily": "HYZhengYuan-55W",
+    "fontFamily": "Maple Mono",
+    "fontSize": 16,
+    "useEditorFont": false
+  }
+}

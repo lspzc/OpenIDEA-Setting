@@ -1,0 +1,11 @@
+{
+  "appearance": {
+    "differentToolWindowBackground": true,
+    "locale": "zh",
+    "theme": "dark",
+    "uiFontFallback": "Noto Sans SC",
+    "uiFontFamily": "JetBrains Mono",
+    "uiFontSize": 13,
+    "useCustomFont": true
+  }
+}

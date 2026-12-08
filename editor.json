@@ -1,0 +1,912 @@
+{
+  "editor": {
+    "appearance": {
+      "renderDocComments": true
+    },
+    "breadcrumbs": {
+      "show": false
+    },
+    "codeStyle": {
+      "detectIndents": false,
+      "languages": {
+        "java": {
+          "lineCommentAddSpace": true,
+          "lineCommentAtFirstColumn": false
+        },
+        "xml": {
+          "lineCommentAtFirstColumn": false
+        }
+      }
+    },
+    "colorScheme": "custom-740a2b1f-7e7c-4e6e-912e-7782c90fae6c",
+    "customSchemes": {
+      "custom-24b0f859-2196-459e-ae89-077800a42457": {
+        "attributes": {
+          "metadata": {
+            "bold": false,
+            "foreground": "#808000",
+            "italic": false
+          }
+        },
+        "name": "Light",
+        "parent": "light"
+      },
+      "custom-2e14b85f-4cf5-4688-a251-92640fa29dbf": {
+        "attributes": {
+          "ansiBlack": {
+            "foreground": "#000000"
+          },
+          "ansiBlue": {
+            "foreground": "#3993d4"
+          },
+          "ansiBrightBlack": {
+            "foreground": "#595959"
+          },
+          "ansiBrightBlue": {
+            "foreground": "#1fb0ff"
+          },
+          "ansiBrightCyan": {
+            "foreground": "#00e5e5"
+          },
+          "ansiBrightGreen": {
+            "foreground": "#4fc414"
+          },
+          "ansiBrightMagenta": {
+            "foreground": "#ed7eed"
+          },
+          "ansiBrightRed": {
+            "foreground": "#ff4050"
+          },
+          "ansiBrightWhite": {
+            "foreground": "#ffffff"
+          },
+          "ansiBrightYellow": {
+            "foreground": "#e5bf00"
+          },
+          "ansiCyan": {
+            "foreground": "#00a3a3"
+          },
+          "ansiGreen": {
+            "foreground": "#5c962c"
+          },
+          "ansiMagenta": {
+            "foreground": "#a771bf"
+          },
+          "ansiRed": {
+            "foreground": "#f0524f"
+          },
+          "ansiWhite": {
+            "foreground": "#808080"
+          },
+          "ansiYellow": {
+            "foreground": "#a68a0d"
+          },
+          "caret": {
+            "foreground": "#bbbbbb"
+          },
+          "caretRow": {
+            "background": "#323232"
+          },
+          "consoleBackground": {
+            "background": "#2b2b2b"
+          },
+          "constant": {
+            "bold": false,
+            "foreground": "#9876aa",
+            "italic": true
+          },
+          "docComment": {
+            "bold": false,
+            "foreground": "#629755",
+            "italic": true
+          },
+          "docCommentMarkup": {
+            "bold": false,
+            "foreground": "#77b767",
+            "italic": false
+          },
+          "docCommentTag": {
+            "bold": true,
+            "effect": "underline",
+            "effectColor": "#629755",
+            "foreground": "#629755",
+            "italic": true
+          },
+          "docCommentTagValue": {
+            "bold": false,
+            "foreground": "#8a653b",
+            "italic": false
+          },
+          "error": {
+            "effect": "wave",
+            "effectColor": "#bc3f3c"
+          },
+          "escape": {
+            "bold": false,
+            "foreground": "#cc7832",
+            "italic": false
+          },
+          "field": {
+            "bold": false,
+            "foreground": "#9876aa",
+            "italic": false
+          },
+          "folded": {
+            "background": "#3a3a3a",
+            "foreground": "#8c8c8c"
+          },
+          "functionCall": {
+            "bold": false,
+            "italic": false
+          },
+          "functionDeclaration": {
+            "bold": false,
+            "foreground": "#ffc66d",
+            "italic": false
+          },
+          "identifier": {
+            "bold": false,
+            "foreground": "#a9b7c6",
+            "italic": false
+          },
+          "identifierUnderCaret": {
+            "background": "#344134"
+          },
+          "identifierUnderCaretWrite": {
+            "background": "#40332b"
+          },
+          "indentGuide": {
+            "foreground": "#373737"
+          },
+          "inlay": {
+            "background": "#3b3b3b",
+            "foreground": "#787878"
+          },
+          "invalid": {
+            "bold": false,
+            "effect": "wave",
+            "effectColor": "#ff0000",
+            "foreground": "#6a8759",
+            "italic": false
+          },
+          "keyword": {
+            "bold": false,
+            "foreground": "#cc7832",
+            "italic": false
+          },
+          "lineComment": {
+            "bold": false,
+            "foreground": "#808080",
+            "italic": false
+          },
+          "lineNumber": {
+            "foreground": "#606366"
+          },
+          "lineNumberCaret": {
+            "foreground": "#a4a3a3"
+          },
+          "matchedBrace": {
+            "background": "#3b514d"
+          },
+          "metadata": {
+            "bold": false,
+            "foreground": "#bbb529",
+            "italic": false
+          },
+          "methodSeparator": {
+            "foreground": "#4d4d4d"
+          },
+          "number": {
+            "bold": false,
+            "foreground": "#6897bb",
+            "italic": false
+          },
+          "operator": {
+            "bold": false,
+            "italic": false
+          },
+          "rightMargin": {
+            "foreground": "#4d4d4d"
+          },
+          "searchResult": {
+            "background": "#155221"
+          },
+          "searchResultCurrent": {
+            "background": "#32593d"
+          },
+          "selection": {
+            "background": "#214283"
+          },
+          "string": {
+            "bold": false,
+            "foreground": "#6a8759",
+            "italic": false
+          },
+          "text": {
+            "background": "#2b2b2b",
+            "foreground": "#a9b7c6"
+          },
+          "todo": {
+            "bold": false,
+            "foreground": "#a8c023",
+            "italic": true
+          },
+          "unused": {
+            "foreground": "#72737a"
+          },
+          "whitespaces": {
+            "foreground": "#606060"
+          }
+        },
+        "name": "Darcula",
+        "parent": "dark"
+      },
+      "custom-740a2b1f-7e7c-4e6e-912e-7782c90fae6c": {
+        "attributes": {
+          "ansiBlack": {
+            "foreground": "#000000"
+          },
+          "ansiBlue": {
+            "foreground": "#3993d4"
+          },
+          "ansiBrightBlack": {
+            "foreground": "#595959"
+          },
+          "ansiBrightBlue": {
+            "foreground": "#1fb0ff"
+          },
+          "ansiBrightCyan": {
+            "foreground": "#00e5e5"
+          },
+          "ansiBrightGreen": {
+            "foreground": "#4fc414"
+          },
+          "ansiBrightMagenta": {
+            "foreground": "#ed7eed"
+          },
+          "ansiBrightRed": {
+            "foreground": "#ff4050"
+          },
+          "ansiBrightWhite": {
+            "foreground": "#ffffff"
+          },
+          "ansiBrightYellow": {
+            "foreground": "#e5bf00"
+          },
+          "ansiCyan": {
+            "foreground": "#00a3a3"
+          },
+          "ansiGreen": {
+            "foreground": "#5c962c"
+          },
+          "ansiMagenta": {
+            "foreground": "#a771bf"
+          },
+          "ansiRed": {
+            "foreground": "#f0524f"
+          },
+          "ansiWhite": {
+            "foreground": "#808080"
+          },
+          "ansiYellow": {
+            "foreground": "#a68a0d"
+          },
+          "caret": {
+            "foreground": "#ced0d6"
+          },
+          "caretRow": {
+            "background": "#1f2024"
+          },
+          "consoleBackground": {
+            "background": "#191a1c"
+          },
+          "constant": {
+            "bold": false,
+            "foreground": "#c77dbb",
+            "italic": true
+          },
+          "docComment": {
+            "bold": false,
+            "foreground": "#5f826b",
+            "italic": true
+          },
+          "docCommentMarkup": {
+            "bold": false,
+            "foreground": "#68a67e",
+            "italic": false
+          },
+          "docCommentTag": {
+            "bold": false,
+            "foreground": "#67a37c",
+            "italic": false
+          },
+          "docCommentTagValue": {
+            "bold": false,
+            "foreground": "#abadb3",
+            "italic": false
+          },
+          "error": {
+            "effect": "wave",
+            "effectColor": "#fa6675"
+          },
+          "escape": {
+            "bold": false,
+            "foreground": "#cf8e6d",
+            "italic": false
+          },
+          "field": {
+            "bold": false,
+            "foreground": "#c77dbb",
+            "italic": false
+          },
+          "folded": {
+            "background": "#393b40",
+            "foreground": "#868991"
+          },
+          "functionCall": {
+            "bold": false,
+            "foreground": "#bcbec4",
+            "italic": false
+          },
+          "functionDeclaration": {
+            "bold": false,
+            "foreground": "#56a8f5",
+            "italic": false
+          },
+          "gitAnnotationsLastCommit": {
+            "foreground": "#ced0d6"
+          },
+          "identifier": {
+            "bold": false,
+            "foreground": "#bcbec4",
+            "italic": false
+          },
+          "identifierUnderCaret": {
+            "background": "#373b39"
+          },
+          "identifierUnderCaretWrite": {
+            "background": "#402f33"
+          },
+          "indentGuide": {
+            "foreground": "#323438"
+          },
+          "inlay": {
+            "background": "#393b40",
+            "foreground": "#868a91"
+          },
+          "invalid": {
+            "bold": false,
+            "effect": "wave",
+            "effectColor": "#fa6675",
+            "foreground": "#cf8e6d",
+            "italic": false
+          },
+          "java.typeParameter": {
+            "bold": false,
+            "foreground": "#16baac",
+            "italic": false
+          },
+          "javascript.globalFunction": {
+            "bold": false,
+            "foreground": "#56a8f5",
+            "italic": false
+          },
+          "javascript.globalVariable": {
+            "bold": false,
+            "foreground": "#c77dba",
+            "italic": true
+          },
+          "javascript.instanceMethod": {
+            "bold": false,
+            "foreground": "#56a8f5",
+            "italic": false
+          },
+          "keyword": {
+            "bold": false,
+            "foreground": "#cf8e6d",
+            "italic": true
+          },
+          "kotlin.className": {
+            "bold": false,
+            "foreground": "#16baac",
+            "italic": false
+          },
+          "kotlin.identifier": {
+            "bold": false,
+            "effect": "underline",
+            "effectColor": "#84868c",
+            "italic": false
+          },
+          "kotlin.parameter": {
+            "bold": false,
+            "foreground": "#56c1d6",
+            "italic": false
+          },
+          "lineComment": {
+            "bold": false,
+            "foreground": "#7a7e85",
+            "italic": false
+          },
+          "lineNumber": {
+            "foreground": "#4b5059"
+          },
+          "lineNumberCaret": {
+            "foreground": "#a1a3ab"
+          },
+          "matchedBrace": {
+            "background": "#43454a"
+          },
+          "mdLink": {
+            "bold": false,
+            "effect": "underline",
+            "effectColor": "#56a8f5",
+            "foreground": "#56a8f5",
+            "italic": false
+          },
+          "metadata": {
+            "bold": false,
+            "foreground": "#b3ae60",
+            "italic": false
+          },
+          "methodSeparator": {
+            "foreground": "#43454a"
+          },
+          "number": {
+            "bold": false,
+            "foreground": "#2aacb8",
+            "italic": false
+          },
+          "operator": {
+            "bold": false,
+            "foreground": "#bcbec4",
+            "italic": false
+          },
+          "regexp": {
+            "bold": false,
+            "foreground": "#42c3d4",
+            "italic": false
+          },
+          "rightMargin": {
+            "foreground": "#323438"
+          },
+          "searchResult": {
+            "background": "#2d543f"
+          },
+          "searchResultCurrent": {
+            "background": "#114957"
+          },
+          "selection": {
+            "background": "#214283"
+          },
+          "string": {
+            "bold": false,
+            "foreground": "#6aab73",
+            "italic": false
+          },
+          "text": {
+            "background": "#191a1c",
+            "foreground": "#bcbec4"
+          },
+          "todo": {
+            "bold": false,
+            "foreground": "#8bb33d",
+            "italic": true
+          },
+          "unused": {
+            "foreground": "#6f737a"
+          },
+          "warning": {
+            "effect": "wave",
+            "effectColor": "#f2c55c"
+          },
+          "whitespaces": {
+            "foreground": "#6f737a"
+          }
+        },
+        "name": "lspzc_dark",
+        "parent": "dark"
+      },
+      "custom-920fee0e-b5e7-422e-a4bc-6270628e470a": {
+        "attributes": {
+          "ansiBlack": {
+            "foreground": "#000000"
+          },
+          "ansiBlue": {
+            "foreground": "#3993d4"
+          },
+          "ansiBrightBlack": {
+            "foreground": "#595959"
+          },
+          "ansiBrightBlue": {
+            "foreground": "#1fb0ff"
+          },
+          "ansiBrightCyan": {
+            "foreground": "#00e5e5"
+          },
+          "ansiBrightGreen": {
+            "foreground": "#4fc414"
+          },
+          "ansiBrightMagenta": {
+            "foreground": "#ed7eed"
+          },
+          "ansiBrightRed": {
+            "foreground": "#ff4050"
+          },
+          "ansiBrightWhite": {
+            "foreground": "#ffffff"
+          },
+          "ansiBrightYellow": {
+            "foreground": "#e5bf00"
+          },
+          "ansiCyan": {
+            "foreground": "#00a3a3"
+          },
+          "ansiGreen": {
+            "foreground": "#5c962c"
+          },
+          "ansiMagenta": {
+            "foreground": "#a771bf"
+          },
+          "ansiRed": {
+            "foreground": "#f0524f"
+          },
+          "ansiWhite": {
+            "foreground": "#808080"
+          },
+          "ansiYellow": {
+            "foreground": "#a68a0d"
+          },
+          "caret": {
+            "foreground": "#bbbbbb"
+          },
+          "caretRow": {
+            "background": "#323232"
+          },
+          "consoleBackground": {
+            "background": "#2b2b2b"
+          },
+          "constant": {
+            "bold": false,
+            "foreground": "#9876aa",
+            "italic": true
+          },
+          "docComment": {
+            "bold": false,
+            "foreground": "#629755",
+            "italic": true
+          },
+          "docCommentMarkup": {
+            "bold": false,
+            "foreground": "#77b767",
+            "italic": false
+          },
+          "docCommentTag": {
+            "bold": true,
+            "effect": "underline",
+            "effectColor": "#629755",
+            "foreground": "#629755",
+            "italic": true
+          },
+          "docCommentTagValue": {
+            "bold": false,
+            "foreground": "#8a653b",
+            "italic": false
+          },
+          "error": {
+            "effect": "wave",
+            "effectColor": "#bc3f3c"
+          },
+          "escape": {
+            "bold": false,
+            "foreground": "#cc7832",
+            "italic": false
+          },
+          "field": {
+            "bold": false,
+            "foreground": "#9876aa",
+            "italic": false
+          },
+          "folded": {
+            "background": "#3a3a3a",
+            "foreground": "#8c8c8c"
+          },
+          "functionCall": {
+            "bold": false,
+            "italic": false
+          },
+          "functionDeclaration": {
+            "bold": false,
+            "foreground": "#ffc66d",
+            "italic": false
+          },
+          "identifier": {
+            "bold": false,
+            "foreground": "#a9b7c6",
+            "italic": false
+          },
+          "identifierUnderCaret": {
+            "background": "#344134"
+          },
+          "identifierUnderCaretWrite": {
+            "background": "#40332b"
+          },
+          "indentGuide": {
+            "foreground": "#373737"
+          },
+          "inlay": {
+            "background": "#3b3b3b",
+            "foreground": "#787878"
+          },
+          "invalid": {
+            "bold": false,
+            "effect": "wave",
+            "effectColor": "#ff0000",
+            "foreground": "#6a8759",
+            "italic": false
+          },
+          "keyword": {
+            "bold": false,
+            "foreground": "#cc7832",
+            "italic": false
+          },
+          "lineComment": {
+            "bold": false,
+            "foreground": "#808080",
+            "italic": false
+          },
+          "lineNumber": {
+            "foreground": "#606366"
+          },
+          "lineNumberCaret": {
+            "foreground": "#a4a3a3"
+          },
+          "matchedBrace": {
+            "background": "#3b514d"
+          },
+          "metadata": {
+            "bold": false,
+            "foreground": "#bbb529",
+            "italic": false
+          },
+          "methodSeparator": {
+            "foreground": "#4d4d4d"
+          },
+          "number": {
+            "bold": false,
+            "foreground": "#6897bb",
+            "italic": false
+          },
+          "operator": {
+            "bold": false,
+            "italic": false
+          },
+          "rightMargin": {
+            "foreground": "#4d4d4d"
+          },
+          "searchResult": {
+            "background": "#155221"
+          },
+          "searchResultCurrent": {
+            "background": "#32593d"
+          },
+          "selection": {
+            "background": "#214283"
+          },
+          "string": {
+            "bold": false,
+            "foreground": "#6a8759",
+            "italic": false
+          },
+          "text": {
+            "background": "#2b2b2b",
+            "foreground": "#a9b7c6"
+          },
+          "todo": {
+            "bold": false,
+            "foreground": "#a8c023",
+            "italic": true
+          },
+          "unused": {
+            "foreground": "#72737a"
+          },
+          "whitespaces": {
+            "foreground": "#606060"
+          }
+        },
+        "name": "Dark",
+        "parent": "dark"
+      },
+      "custom-92576009-fca0-4738-8635-bb2a0ad2abee": {
+        "attributes": {
+          "metadata": {
+            "bold": false,
+            "foreground": "#808000",
+            "italic": false
+          }
+        },
+        "name": "Default",
+        "parent": "light"
+      },
+      "custom-c964eecf-f682-4930-a7a4-1b0e1d74ff19": {
+        "attributes": {
+          "metadata": {
+            "bold": false,
+            "foreground": "#808000",
+            "italic": false
+          }
+        },
+        "name": "IntelliJ Light",
+        "parent": "light"
+      },
+      "custom-ddf021b8-2de1-4195-9cef-09aca9c0f368": {
+        "attributes": {
+          "ansiBlack": {
+            "foreground": "#000000"
+          },
+          "caretRow": {
+            "background": "#dfe1e5"
+          },
+          "consoleBackground": {
+            "background": "#f2f2f2"
+          },
+          "constant": {
+            "bold": true,
+            "foreground": "#871094",
+            "italic": true
+          },
+          "diffChanged": {
+            "background": "#c2d8f2",
+            "errorStripeColor": "#b6d2f2"
+          },
+          "docComment": {
+            "bold": false,
+            "foreground": "#808080",
+            "italic": false
+          },
+          "docCommentMarkup": {
+            "background": "#d4e6d4",
+            "bold": false,
+            "italic": false
+          },
+          "docCommentTag": {
+            "bold": false,
+            "effect": "underline",
+            "effectColor": "#999999",
+            "italic": false
+          },
+          "escape": {
+            "bold": false,
+            "foreground": "#0037a6",
+            "italic": false
+          },
+          "field": {
+            "bold": true,
+            "foreground": "#871094",
+            "italic": false
+          },
+          "folded": {
+            "background": "#cacacc",
+            "foreground": "#414d41"
+          },
+          "functionCall": {
+            "bold": false,
+            "italic": false
+          },
+          "functionDeclaration": {
+            "bold": false,
+            "foreground": "#00627a",
+            "italic": false
+          },
+          "gitAnnotationsLastCommit": {
+            "foreground": "#000000"
+          },
+          "gutter": {
+            "background": "#ffffff"
+          },
+          "identifierUnderCaret": {
+            "background": "#e4e4ff"
+          },
+          "identifierUnderCaretWrite": {
+            "background": "#fce8f4"
+          },
+          "indentGuide": {
+            "foreground": "#aeb3c2"
+          },
+          "invalid": {
+            "background": "#ffcccc",
+            "bold": false,
+            "foreground": "#067d17",
+            "italic": false
+          },
+          "java.typeParameter": {
+            "bold": false,
+            "foreground": "#007e8a",
+            "italic": false
+          },
+          "javascript.globalVariable": {
+            "bold": false,
+            "foreground": "#830091",
+            "italic": false
+          },
+          "javascript.identifier": {
+            "bold": false,
+            "foreground": "#2a8c7c",
+            "italic": false
+          },
+          "keyword": {
+            "bold": false,
+            "foreground": "#000080",
+            "italic": true
+          },
+          "lineComment": {
+            "bold": false,
+            "foreground": "#8c8c8c",
+            "italic": true
+          },
+          "lineNumber": {
+            "foreground": "#aeb3c2"
+          },
+          "lineNumberCaret": {
+            "foreground": "#767a8a"
+          },
+          "matchedBrace": {
+            "background": "#93d9d9"
+          },
+          "metadata": {
+            "bold": false,
+            "foreground": "#9e880d",
+            "italic": false
+          },
+          "methodSeparator": {
+            "foreground": "#dfe1e5"
+          },
+          "regexp": {
+            "bold": false,
+            "foreground": "#264eff",
+            "italic": false
+          },
+          "searchResultCurrent": {
+            "background": "#fcd47e"
+          },
+          "selection": {
+            "background": "#a6d2ff"
+          },
+          "text": {
+            "background": "#ffffff",
+            "foreground": "#000000"
+          },
+          "todo": {
+            "bold": false,
+            "foreground": "#008dde",
+            "italic": true
+          },
+          "warning": {
+            "effect": "underline",
+            "effectColor": "#f2bf57"
+          }
+        },
+        "name": "lspzc-light",
+        "parent": "light"
+      }
+    },
+    "fallbackFont": "Noto Sans SC",
+    "fontFamily": "JetBrains Mono",
+    "fontSize": 18,
+    "ligatures": true,
+    "lineHeight": 30,
+    "softWrap": false
+  },
+  "inspections": {
+    "default": {
+      "builtin:spelling": {
+        "enabled": false,
+        "options": {
+          "processCode": true,
+          "processComments": true,
+          "processLiterals": true
+        },
+        "severity": "typo"
+      }
+    }
+  }
+}
