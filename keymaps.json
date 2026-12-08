@@ -3,9 +3,7 @@
     "custom.lspzc": {
       "name": "lspzc keymap",
       "overrides": {
-        "code.extendSelection": [
-          "Ctrl+Up"
-        ],
+        "code.extendSelection": [],
         "editor.moveToPageBottom": [
           "Ctrl+Alt+Down"
         ],
@@ -15,12 +13,18 @@
         ],
         "editor.nextSplitter": [],
         "editor.prevSplitter": [],
+        "editor.scrollDown": [],
         "editor.scrollUp": [],
         "file.settings": [],
         "navigate.back": [
-          "Ctrl+Alt+Left"
+          "Ctrl+Alt+Left",
+          "Ctrl+Down"
         ],
         "navigate.findAction": [],
+        "navigate.forward": [
+          "Ctrl+Alt+Right",
+          "Ctrl+Up"
+        ],
         "toolwindow.project": [],
         "vcs.operations": []
       },
