@@ -1,6 +1,6 @@
 {
   "console": {
-    "softWrap": true
+    "softWrap": false
   },
   "general": {
     "confirmExit": true,
