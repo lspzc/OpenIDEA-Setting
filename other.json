@@ -3,7 +3,7 @@
     "softWrap": true
   },
   "general": {
-    "confirmExit": false,
+    "confirmExit": true,
     "reopenLastProject": false
   },
   "notifications": {
