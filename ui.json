@@ -1,4 +1,4 @@
 {
-  "openidea.projectTree.options": "{\"showUnityMeta\":false,\"showUnityGenerated\":false,\"showHidden\":false,\"showExcluded\":false,\"compact\":true,\"foldersFirst\":true,\"sortBy\":\"name\",\"autoscrollFromSource\":false,\"autoscrollToSource\":false,\"singleClickOpen\":false,\"singleClickExpand\":false,\"showMembers\":false,\"showRootPaths\":true,\"showFileDetails\":false,\"showScratches\":false,\"horizontalScroll\":true}",
+  "openidea.projectTree.options": "{\"showUnityMeta\":false,\"showUnityGenerated\":false,\"showHidden\":false,\"showExcluded\":false,\"compact\":true,\"foldersFirst\":true,\"sortBy\":\"name\",\"autoscrollFromSource\":false,\"autoscrollToSource\":false,\"singleClickOpen\":false,\"singleClickExpand\":false,\"showMembers\":false,\"showRootPaths\":true,\"showFileDetails\":false,\"showScratches\":true,\"horizontalScroll\":true}",
   "openidea.welcome.reopenLastProject": "false"
 }
